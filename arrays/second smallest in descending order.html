@@ -1,0 +1,22 @@
+<script>
+    "use strict"
+    let n, i, a = [], b, j, temp;
+    n = parseInt(prompt('enter n'));
+    i = 0;
+    for (i = 0; i <= n; i++) {
+        b = parseInt(prompt('enter b'));
+        a.push(b);
+    }
+    for (i = 0; i <= n; i++) {
+        for (j = 0; j <= n; j++) {
+            if (a[i] > a[j]) {  // descending order condition
+                temp = a[i];
+                a[i] = a[j];
+                a[j] = temp;
+            }
+        }
+    }
+    document.write("Sorted Array (Descending): " + a + "<br>");
+    document.write("Second Smallest: " + a[n - 1]);
+    </script>
+    

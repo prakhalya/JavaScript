@@ -1,0 +1,24 @@
+<script>
+    let i, j, a = [], n, b, g;
+    n = parseInt(prompt("enter n"));
+    for (i = 0; i <= n; i++) {
+        b = parseInt(prompt("enter b"));
+        a.push(b);
+    }
+    document.write("Array: " + a + "<br>");
+    document.write("Leaders: ");
+    
+    for (i = 0; i <= n; i++) {
+        g = 0;
+        for (j = i + 1; j <= n; j++) {
+            if (a[i] <= a[j]) {
+                g = 1;  // found a bigger or equal element to the right
+                break;
+            }
+        }
+        if (g === 0) {
+            document.write(a[i] + " ");
+        }
+    }
+    </script>
+    

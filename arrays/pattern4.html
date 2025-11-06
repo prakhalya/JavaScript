@@ -1,0 +1,29 @@
+<script>
+    let n = parseInt(prompt("Enter the value of n:"));
+    
+    // Upper triangle (right-aligned)
+    for (let i = 1; i <= n; i++) {
+        // Print spaces
+        for (let j = n; j > i; j--) {
+            document.write("&nbsp;&nbsp;");
+        }
+        // Print stars
+        for (let j = 1; j <= i; j++) {
+            document.write("*&nbsp;");
+        }
+        document.write("<br>");
+    }
+
+    // Lower triangle (reversed)
+    for (let i = 1; i <= n; i++) {
+        // Print spaces
+        for (let j = 1; j < i; j++) {
+            document.write("&nbsp;&nbsp;");
+        }
+        // Print stars
+        for (let j = n - i; j >= 1; j--) {
+            document.write("*&nbsp;");
+        }
+        document.write("<br>");
+    }
+</script>

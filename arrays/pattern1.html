@@ -1,0 +1,15 @@
+<script>
+    let n, i, j;
+    n = parseInt(prompt("Enter n:"));
+    i = 1;  // Start the loop from 1
+    
+    while (i <= n) {
+        j = 1;
+        while (j <= i) {
+            document.write("*" + " "); // Print numbers on the same line
+            j = j + 1;
+        }
+        document.write("<br>"); // Print a line break after each row
+        i = i + 1;
+    }
+</script>

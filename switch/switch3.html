@@ -1,0 +1,27 @@
+<script>
+    "use strict"
+    let lt,a,b,c;
+    a=parseInt(prompt("enter a:"));
+    b=parseInt(prompt("enter b:"));
+    lt=prompt("enter an operator:");
+    switch(lt){
+        case '+':
+            c=a+b;
+            document.write("addition=",c);
+            break;
+        case '-':
+            c=a-b;
+            document.write("subtraction=",c);
+            break;
+        case '*':
+            c=a*b;
+            document.write("multiplication=",c);
+            break;
+        case '/':
+            c=a/b;
+            document.write("division",c);
+            break;
+        default:
+            document.write("null");
+    }
+</script>

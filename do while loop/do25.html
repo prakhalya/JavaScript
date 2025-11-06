@@ -1,0 +1,12 @@
+<script>
+    "use strict"
+    let i,b,a;
+    i=parseInt(prompt("i:"));
+    b=1;
+    do{
+        a=i%10;
+        b=b*a;
+        i=Math.floor(i/10);
+    }while(i>0);
+    document.write(b)
+</script>

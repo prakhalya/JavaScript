@@ -1,0 +1,39 @@
+<script>
+    "use script"
+    let i,n,r,b,pd,s,c;
+    i=prompt("hexa:");
+    n=0;
+    r=0;
+    b=0;
+    p=0;
+    d=0;
+    s=i.length-1;
+    while(n<=s){
+        c=i[s];
+        if(c=="A"){
+            d=10;
+        }
+        else if(c=="B"){
+            d=11;
+        }
+        else if(c=="C"){
+            d=12;
+        }
+        else if(c=="D"){
+            d=13;
+        }
+        else if(c=="E"){
+            d=14;
+        }
+        else if(c=="F"){
+            d=15;
+        }
+        else{
+            d=int(c);
+            r=d*Math.pow(16,p)+r;
+            p=p+1;
+            s=s-1;
+        }
+    }
+    document.write(r);
+</script>

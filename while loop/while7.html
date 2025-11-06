@@ -1,0 +1,12 @@
+<script>
+    "use strict"
+    let i,a,b;
+    i=parseInt(prompt("enter a number:"));
+    b=0;
+    while(i>0){
+        a=i%10;
+        b=b*10+a;
+        i=Math.floor(i/10);
+    }
+    document.write("reversed no:",b);
+</script>

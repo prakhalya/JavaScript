@@ -1,0 +1,15 @@
+<script>
+    "use strict"
+    let n,p,b,s,r;
+    n=parseInt(prompt("decimal num:"));
+    p=0;
+    b=0;
+    do{
+        r=n%2;
+        s=r*Math.pow(10,p);
+        b=b+s;
+        p=p+1
+        n=Math.floor(n/2);
+    }while(n>0);
+    document.write(b)
+</script>

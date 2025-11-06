@@ -1,0 +1,23 @@
+<script>
+    "use strict"
+    let i,b,e,c,n,d,f,g,a;
+    i=parseInt(prompt("enter a number:"));
+    c=i;
+    for(b=0;i>0;i=Math.floor(i/10)){
+        n=Math.pow(i,2);
+        a=n%100;
+        b=b*10+a;
+    }
+    f=Math.sqrt(b);
+    for(e=0;f>0; f=Math.floor(f/10)){
+        d=f%10;
+        e=e*10+d;
+          }
+    g=e;
+    if(g==c){
+        document.write("adam");
+    }
+    else{
+        document.write("not an adam");
+    }
+</script>

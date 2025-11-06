@@ -1,0 +1,42 @@
+<script>
+    "use strict"
+    let i,b,p,s,r,c,n;
+    i=parseInt(prompt("octal:"));
+    b=0;
+    p=0;
+    for(p=0;i>0;i=Math.floor(i/10)){
+        r=i%10;
+        s=r%Math.pow(8,p);
+        b=b+s;
+        p=p+1;
+        
+    }
+    c="";
+    for(p=0;b>0;b=Math.floor(b/16)){
+        r=b%16;
+        if(r>0 && r<=9){
+            c=String(r)+c;
+        }
+        else if(r==10){
+            c="A"+c;
+        } 
+        else if(r==11){
+            c="B"+c;
+        }   
+        else if(r==12){
+            c="C"+c;
+        }   
+        else if(r==13){
+            c="D"+c;
+        }   
+        else if(r==14){
+            c="E"+c;
+        }   
+        else if(r==15){
+            c="F"+c;
+        }   
+             
+    }
+    document.write(c);
+
+</script>

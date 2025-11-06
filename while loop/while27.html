@@ -1,0 +1,25 @@
+<script>
+    "use strict"
+    let i,n,h,d,o,a;
+    i=parseInt(prompt("i:"));
+    n=parseInt(prompt("n:"));
+    h=0;
+    d=0;
+    u=0;
+    while(i<=n){
+        a=parseInt(prompt("a:"));
+        if(a<0){
+            h=h+1;
+        }
+        else if(a>0){
+            u=u+1;
+        }
+        else{
+            d=d+1;
+        }
+        i+=1
+    }
+    document.write("positive",h);
+    document.write("negative",u);
+    document.write("zero",d);
+</script>

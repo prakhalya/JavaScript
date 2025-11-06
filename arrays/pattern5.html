@@ -1,0 +1,19 @@
+<script>
+    let n = 5;
+    
+    // Top half: 5 to 1
+    let i = n;
+    while (i > 0) {
+        let spaces = n - i;
+        document.write('&nbsp;'.repeat(spaces) + '*'.repeat(i) + '<br>');
+        i--;
+    }
+    
+    // Bottom half: 2 to 5
+    i = 2;
+    while (i <= n) {
+        let spaces = n - i;
+        document.write('&nbsp;'.repeat(spaces) + '*'.repeat(i) + '<br>');
+        i++;
+    }
+    </script>

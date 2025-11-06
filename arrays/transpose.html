@@ -1,0 +1,47 @@
+<script>
+    let i = 0, j, n, x;
+    let a = [], b = [], transpose = [];
+
+    // Input: size of the matrix
+    n = parseInt(prompt("Enter n"));
+
+    // Input: matrix elements
+    while (i < n) {
+        j = 0;
+        b = [];
+        while (j < n) {
+            x = parseInt(prompt("Enter x"));
+            b.push(x);
+            j++;
+        }
+        a.push(b);
+        i++;
+    }
+
+    // Output: original matrix
+    document.write("Original Matrix:<br>");
+    for (i = 0; i < n; i++) {
+        for (j = 0; j < n; j++) {
+            document.write(a[i][j] + "&nbsp;&nbsp;");
+        }
+        document.write("<br>");
+    }
+
+    // Transpose the matrix
+    for (i = 0; i < n; i++) {
+        let row = [];
+        for (j = 0; j < n; j++) {
+            row.push(a[j][i]);
+        }
+        transpose.push(row);
+    }
+
+    // Output: transposed matrix
+    document.write("Transpose:<br>");
+    for (i = 0; i < n; i++) {
+        for (j = 0; j < n; j++) {
+            document.write(transpose[i][j] + "&nbsp;&nbsp;");
+        }
+        document.write("<br>");
+    }
+</script>

@@ -1,0 +1,30 @@
+<script>
+    "use strict";
+    
+    // Get number of elements
+    let n = parseInt(prompt("How many numbers in each array?"));
+    
+    // Get first array
+    let a = [];
+    for (let i = 0; i < n; i++) {
+        a.push(parseInt(prompt("Enter number " + (i + 1) + " for first array:")));
+    }
+    
+    // Get second array
+    let b = [];
+    for (let i = 0; i < n; i++) {
+        b.push(parseInt(prompt("Enter number " + (i + 1) + " for second array:")));
+    }
+    
+    // Add element by element
+    let sum = [];
+    for (let i = 0; i < n; i++) {
+        sum.push(a[i] + b[i]);
+    }
+    
+    // Show results
+    document.write("First array: " + a + "<br>");
+    document.write("Second array: " + b + "<br>");
+    document.write("Sum array: " + sum + "<br>");
+    </script>
+    

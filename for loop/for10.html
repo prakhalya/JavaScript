@@ -1,0 +1,24 @@
+<script>
+    "use strict"
+    let i,n,d,a,c,b,e;
+    i=parseInt(prompt("enter a number:"));
+    n=i;
+    d=i;
+    
+    for(a=0;i>0;a++){
+        i=Math.floor(i/10);
+        
+    }
+    for(c=0;d>0; d=Math.floor(d/10)){
+        b=d%10;
+        e=Math.pow(b,a);
+        c=c+e;
+       
+    }
+    if(n==c){
+        document.write("armstrong number");
+    }
+    else{
+        document.write("not a armstrong number");
+    }
+</script>

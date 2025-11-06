@@ -1,0 +1,18 @@
+<script>
+    "use strict"
+    let i,b,c,a;
+    i=parseInt(prompt("enter a number:"));
+    b=0;
+    c=i;
+    do{
+        a=i%10;
+        b=b*10+a;
+        i=Math.floor(i/10);
+    }while(i>0);
+    if(c==b){
+        document.write("palindrome");
+    }
+    else{
+        document.write("not palindrome");
+    }
+</script>

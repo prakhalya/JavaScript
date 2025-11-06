@@ -1,0 +1,69 @@
+<script>
+    let i, a, c, b, j, x, d, f, n, k, y;
+    n = parseInt(prompt("Enter n")); // Fix: Initialize 'n'
+    i = 0;
+    a = [];
+
+    // Read matrix A
+    while (i < n) {
+        j = 0;
+        b = [];
+        while (j < n) {
+            x = parseInt(prompt("Enter x"));
+            b.push(x);
+            j = j + 1;
+        }
+        a.push(b);
+        i = i + 1;
+    }
+
+    i = 0;
+    c = [];
+
+    // Read matrix C
+    while (i < n) {
+        j = 0;
+        d = [];
+        while (j < n) {
+            y = parseInt(prompt("Enter y"));
+            d.push(y);
+            j = j + 1;
+        }
+        c.push(d); // Fix: use push instead of append
+        i = i + 1;
+    }
+
+    i = 0;
+    result = [];
+
+    // Matrix multiplication (logic as written, fixing only usage bugs)
+    while (i < n) {
+        j = 0;
+        ad = [];
+        while (j < n) {
+            f = 0;
+            k = 0;
+            while (k < n) {
+                f += a[i][k] * c[k][j]; // Fix: use correct matrix multiplication logic
+                k = k + 1;
+            }
+            ad.push(f);
+            j = j + 1;
+        }
+        result.push(ad);
+        i = i + 1;
+    }
+
+    // Output matrix
+    i = 0;
+    document.write("<br>Result Matrix:<br>");
+    while (i < n) {
+        j = 0;
+        while (j < n) {
+            document.write(result[i][j] + "&nbsp;&nbsp;"); // Fix: '&nspb' -> '&nbsp;'
+            j = j + 1;
+        }
+        document.write("<br>");
+        i = i + 1;
+    }
+</script>

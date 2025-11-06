@@ -1,0 +1,20 @@
+<script>
+    "use strict"
+    let i,a,d,c,b,e,f,g,h;
+    i=parseInt(prompt("I:"));
+    a=0;
+    d=0;
+    e=0;
+    f=0;
+    g=0;
+    h=i;
+    do{
+        a=a+1;
+        i=Math.floor(i/10);
+    }while(i!=0);
+    b=h%10;
+    c=Math.floor(Math.pow(10,a-1))-a;
+    d=h%Math.pow(10,a-1)-a;
+    e=b*Math.pow(10,a-1)+d+c;
+    document.write(e);
+</script>

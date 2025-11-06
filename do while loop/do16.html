@@ -1,0 +1,31 @@
+<script>
+    "use strict"
+   let n=parseInt(prompt("decimal:"));
+   let c="";
+    do{
+       let r=n%16;
+        if(r>0 && r<=9){
+            c=String(r)+c;
+        }
+        else if(r==10){
+            c="A"+c;
+        } 
+        else if(r==11){
+            c="B"+c;
+        }   
+        else if(r==12){
+            c="C"+c;
+        }   
+        else if(r==13){
+            c="D"+c;
+        }   
+        else if(r==14){
+            c="E"+c;
+        }   
+        else if(r==15){
+            c="F"+c;
+        }   
+        n=Math.floor(n/16);     
+    }while(n>0);
+    document.write(c);
+</script>
